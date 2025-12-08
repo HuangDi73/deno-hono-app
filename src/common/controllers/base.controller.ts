@@ -1,6 +1,6 @@
-import { IControllerRoute } from "./interfaces/route.interface.ts";
-import { ILoggerService } from "./interfaces/logger.service.interface.ts";
+import { ILoggerService } from "../logger/logger.service.interface.ts";
 import { Hono } from "@hono/hono";
+import { IControllerRoute } from "./route.interface.ts";
 
 export abstract class BaseController {
   private readonly _router: Hono;

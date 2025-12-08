@@ -1,5 +1,5 @@
 import { Handler, Hono } from "@hono/hono";
-import { IMiddleware } from "./middleware.interface.ts";
+import { IMiddleware } from "../middlewares/middleware.interface.ts";
 
 export interface IControllerRoute {
   method: keyof Pick<Hono, "get" | "post" | "put" | "patch" | "delete">;

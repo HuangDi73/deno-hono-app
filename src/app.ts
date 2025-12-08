@@ -1,6 +1,6 @@
 import { UserController } from "./core/user/user.controller.ts";
 import { inject, injectable } from "@needle-di/core";
-import { ExceptionFilter } from "./common/exception.filter.ts";
+import { ExceptionFilter } from "./common/exceptions/exception.filter.ts";
 import { LoggerService } from "./common/logger/logger.service.ts";
 import { Hono } from "@hono/hono";
 import { logger } from "@hono/hono/logger";

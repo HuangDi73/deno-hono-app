@@ -2,7 +2,7 @@ import { UserService } from "./user.service.ts";
 import { CreateUserDTO } from "./dto/create-user.dto.ts";
 import { LoggerService } from "./../../common/logger/logger.service.ts";
 import { inject, injectable } from "@needle-di/core";
-import { BaseController } from "../../common/base.controller.ts";
+import { BaseController } from "../../common/controllers/base.controller.ts";
 import { IUserController } from "./interfaces/user.controller.interface.ts";
 import { Context } from "@hono/hono";
 
@@ -28,8 +28,9 @@ export class UserController extends BaseController implements IUserController {
     return c.json(users);
   }
 
-  public findOneById(c: Context): void {
-    c.json({ message: "findOneById handler" });
+  public async findOneById(c: Context): Promise<Response> {
+    const user = await this.userService.findOneById(Number(c.req.param("id")));
+    return c.json(user);
   }
 
   async create(c: Context): Promise<Response> {

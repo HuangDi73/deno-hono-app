@@ -1,7 +1,7 @@
 import { injectable } from "@needle-di/core";
-import { IExceptionFilter } from "./interfaces/exception.filter.interface.ts";
 import { Context, Next } from "@hono/hono";
 import { HTTPException } from "@hono/hono/http-exception";
+import { IExceptionFilter } from "./exception.filter.interface.ts";
 
 @injectable()
 export class ExceptionFilter implements IExceptionFilter {

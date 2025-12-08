@@ -1,6 +1,6 @@
 import { injectable } from "@needle-di/core";
 import { ConsoleHandler, getLogger, Logger, LogRecord, setup } from "@std/log";
-import { ILoggerService } from "../interfaces/logger.service.interface.ts";
+import { ILoggerService } from "./logger.service.interface.ts";
 
 @injectable()
 export class LoggerService implements ILoggerService {

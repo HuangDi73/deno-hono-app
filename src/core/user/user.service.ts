@@ -14,9 +14,9 @@ export class UserService implements IUserService {
     return await this.userRepository.findAll();
   }
 
-  // async findOneById(id: number): Promise<User> {
-  //   return await this.userRepository.findOneById(id);
-  // }
+  async findOneById(id: number): Promise<User> {
+    return await this.userRepository.findOneById(id);
+  }
 
   async create(dto: CreateUserDTO): Promise<void> {
     const user = new User(dto.email, dto.name);
